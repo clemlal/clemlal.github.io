@@ -24,6 +24,7 @@ js/sw-gradients.js         Interactive private sliced-Wasserstein demo in the Ju
 js/semidual-selection.js   Interactive private transport-potential selection demo in the July 2025 ICML item of news_archive.html
 photos/                    Profile picture and event photos used in the news
 randomDocuments/           Talk slides (.pdf and .key) and other documents linked from the page
+talks/<name>/              Slidev decks (HTML), copied by "npm run publish:site" from their own repos; not linked from the page
 teaching/<year>_<course>/  One folder per course and academic year: index.html + all its materials
 blog/<name>/               One folder per published blog post: index.html + its images
 drafts/<name>/             Blog drafts, local only: ignored by git (.gitignore), never published
