@@ -1,0 +1,1 @@
+import{V as e,W as t,x as n}from"./modules/shiki-X0KsozCn.js";import{rt as r,yt as i}from"./index-uihDfyh7.js";var a={class:`cite`},o=i({__name:`Cite`,setup(i){let{$slidev:o,$nav:s,$clicksContext:c,$clicks:l,$page:u,$renderContext:d,$frontmatter:f}=r();return(r,i)=>(e(),n(`div`,a,[t(r.$slots,`default`,{},void 0,!0)]))}},[[`__scopeId`,`data-v-e53289e8`]]);export{o as t};
